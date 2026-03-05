@@ -1,0 +1,14 @@
+{
+  "name": "redshirt-ai",
+  "version": "1.0.0",
+  "description": "RedshirtAI Away Team — we send AIs to the future to die so you don't have to.",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  }
+}
